@@ -1,0 +1,22 @@
+# Create/update .gitignore
+cat > .gitignore << 'EOF'
+# Environment variables
+.env
+*.env
+backend/.env
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+EOF
+
+# Verify .env won't be tracked
+cat .gitignore
