@@ -7,9 +7,9 @@ import traceback, json
 
 load_dotenv()
 
-DEFAULT_PROVIDER = os.getenv("PROVIDER", "openai")  # Changed from "mock" to "openai"
-DEFAULT_MODEL = os.getenv("MODEL", "gpt-4o-mini")
-API_KEY = os.getenv("API_KEY", "dev-secret-123")
+DEFAULT_PROVIDER = os.getenv("PROVIDER")  # Changed from "mock" to "openai"
+DEFAULT_MODEL = os.getenv("MODEL")
+API_KEY = os.getenv("API_KEY")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY")
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY")  # Added Claude support
